@@ -20,6 +20,8 @@ import { stickyScrollbar } from './sticky-scrollbar.js';
 import { clipboardHijacking } from './clipboard-hijacking.js';
 import { updateBanner } from './update-banner.js';
 import { passwordRequirements } from './password-requirements.js';
+import { consentFatigue } from './consent-fatigue.js';
+import { exitIntent } from './exit-intent.js';
 
 export const allAnnoyances = [
   cookieBanner,
@@ -40,4 +42,6 @@ export const allAnnoyances = [
   clipboardHijacking,
   updateBanner,
   passwordRequirements,
+  consentFatigue,
+  exitIntent,
 ];

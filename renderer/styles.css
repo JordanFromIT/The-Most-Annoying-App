@@ -615,3 +615,21 @@ body {
 
 /* Sticky Scrollbar (stuck state) */
 .custom-scrollbar-thumb.stuck { background: #e94560; }
+
+/* Consent Fatigue */
+.consent-modal { background: white; border-radius: 8px; padding: 24px; max-width: 380px; width: 90%; position: relative; z-index: 1; text-align: center; box-shadow: 0 20px 60px rgba(0,0,0,0.3); }
+.consent-modal a { color: #4a90d9; }
+.consent-sub { font-weight: 600; margin-top: 12px; }
+.consent-actions { display: flex; gap: 8px; justify-content: center; margin-top: 16px; }
+
+/* Exit Intent */
+.exit-modal { background: white; border-radius: 12px; padding: 32px; max-width: 420px; width: 90%; position: relative; z-index: 1; text-align: center; box-shadow: 0 20px 60px rgba(0,0,0,0.3); }
+.exit-modal h2 { color: #e94560; font-size: 24px; margin-bottom: 8px; }
+.spin-wheel-container { position: relative; width: 200px; height: 200px; margin: 20px auto; }
+.spin-wheel { width: 200px; height: 200px; border-radius: 50%; background: conic-gradient(#e94560, #f5a623, #4a90d9, #28a745, #9b59b6, #e94560); display: flex; align-items: center; justify-content: center; position: relative; }
+.wheel-segment { position: absolute; font-size: 8px; font-weight: bold; color: white; text-shadow: 1px 1px 2px rgba(0,0,0,0.5); }
+.wheel-pointer { position: absolute; top: -10px; left: 50%; transform: translateX(-50%); font-size: 24px; z-index: 2; }
+.spin-btn { margin-top: 16px; font-size: 18px; padding: 12px 32px; animation: pulse 1.5s infinite; }
+@keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.05); } }
+.exit-actually-close { background: none; border: none; color: #aaa; font-size: 11px; margin-top: 12px; cursor: pointer; text-decoration: underline; display: block; }
+.spin-result { margin-top: 16px; font-size: 18px; font-weight: bold; color: #28a745; }
