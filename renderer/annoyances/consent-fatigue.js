@@ -8,9 +8,15 @@ const triggerCondition = { type: 'passive', delay: 50000 };
 const priority = 2;
 
 let clickHandler = null;
+let skipNext = false;
 
 function activate() {
   clickHandler = (e) => {
+    if (skipNext) {
+      skipNext = false;
+      return;
+    }
+
     const target = e.target.closest('button, .btn');
     if (!target) return;
 
@@ -53,7 +59,8 @@ function activate() {
     agreeBtn.textContent = 'I Agree';
     agreeBtn.addEventListener('click', () => {
       overlay.remove();
-      // Re-fire the original click on the target
+      // Skip the next capture-phase interception so the re-fired click goes through
+      skipNext = true;
       target.click();
     });
 

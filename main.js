@@ -35,6 +35,10 @@ ipcMain.on('window:force-close', () => {
   mainWindow.close();
 });
 
+ipcMain.on('window:attempt-close', () => {
+  mainWindow.close();
+});
+
 ipcMain.handle('window:get-mouse-position', () => {
   return screen.getCursorScreenPoint();
 });

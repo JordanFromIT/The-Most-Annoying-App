@@ -10,7 +10,7 @@ scheduler.registerAll(allAnnoyances);
 
 // Set up custom title bar controls
 document.getElementById('close-btn').addEventListener('click', () => {
-  window.electronAPI.forceClose();
+  window.electronAPI.attemptClose();
 });
 
 // Panic quit: Ctrl+Q / Cmd+Q
