@@ -3,7 +3,7 @@
 
 const id = 'scroll-hijacking';
 
-const triggerCondition = { type: 'passive', delay: 30000 };
+const triggerCondition = { type: 'passive', delay: 60000 };
 
 const priority = 1;
 

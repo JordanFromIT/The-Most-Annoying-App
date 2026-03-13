@@ -3,7 +3,7 @@
 
 const id = 'update-banner';
 
-const triggerCondition = { type: 'timer', delay: 40000 };
+const triggerCondition = { type: 'timer', delay: 75000 };
 
 const priority = 2;
 

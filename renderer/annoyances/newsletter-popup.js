@@ -3,7 +3,7 @@
 
 const id = 'newsletter-popup';
 
-const triggerCondition = { type: 'timer', delay: 2000 };
+const triggerCondition = { type: 'timer', delay: 5000 };
 
 const priority = 2;
 

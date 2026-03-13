@@ -3,7 +3,7 @@
 
 const id = 'notification-request';
 
-const triggerCondition = { type: 'interval', delay: 10000, interval: 30000 };
+const triggerCondition = { type: 'interval', delay: 25000, interval: 45000 };
 
 const priority = 2;
 

@@ -3,7 +3,7 @@
 
 const id = 'consent-fatigue';
 
-const triggerCondition = { type: 'passive', delay: 50000 };
+const triggerCondition = { type: 'passive', delay: 100000 };
 
 const priority = 2;
 

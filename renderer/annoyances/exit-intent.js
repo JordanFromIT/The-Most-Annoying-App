@@ -130,9 +130,9 @@ function _showPopup() {
   closeLink.className = 'exit-actually-close';
   closeLink.textContent = 'No thanks, I want to leave';
   closeLink.addEventListener('click', () => {
-    if (window.electronAPI && window.electronAPI.forceClose) {
-      window.electronAPI.forceClose();
-    }
+    overlay.remove();
+    // Reset so it can trigger again later
+    shown = false;
   });
   modal.appendChild(closeLink);
 

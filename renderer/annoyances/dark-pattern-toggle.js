@@ -3,7 +3,7 @@
 
 const id = 'dark-pattern-toggle';
 
-const triggerCondition = { type: 'timer', delay: 60000 };
+const triggerCondition = { type: 'timer', delay: 120000 };
 
 const priority = 2;
 
